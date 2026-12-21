@@ -31,7 +31,8 @@ class IsaacROSZedMonoRectDepthLaunchFragment(IsaacROSLaunchFragment):
     @staticmethod
     def get_interface_specs() -> Dict[str, Any]:
         return {
-            'camera_resolution': {'width': 1200, 'height': 720},
+            # zed_mono_depth.yaml publishes HD720 (1280x720) downscaled by 2.
+            'camera_resolution': {'width': 640, 'height': 360},
             'camera_frame': 'zed2_base_link',
             'camera_model': 'zed2',
             'focal_length': {
